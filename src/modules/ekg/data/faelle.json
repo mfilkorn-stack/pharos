@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "hinweis": "Nur Fälle mit status 'geprüft' gelten als freigegeben. Lösungen ohne Medikamente/Dosierungen.",
+  "faelle": [
+    {
+      "id": "fall-01",
+      "nr": 1,
+      "titel": "Rechtsschenkelblock",
+      "status": "eingereicht",
+      "herkunft": "einsender",
+      "quelle": "Foto vom corpuls-Bildschirm (12-Kanal-Übersicht), Einsender: Projektinhaber; entzerrt und ohne Kopfzeile",
+      "bild": "/ekg/faelle/fall-01.webp",
+      "vorlage": "corpuls-c3-12kanal-bildschirm",
+      "vorschubMmS": 25,
+      "pxPerMm": 7.9,
+      "loesung": {
+        "rhythmus": "sinus",
+        "frequenz": 75,
+        "qrsBreite": "breit",
+        "schenkelblock": "rsb",
+        "st": {
+          "hebungen": [],
+          "senkungen": []
+        },
+        "einordnung": "abklaeren",
+        "gesamtbefund": "Sinusrhythmus mit komplettem Rechtsschenkelblock.",
+        "lernpunkt": "RSB: M-förmiges rSR' in V1/V2, breites S in I und V6, QRS ≥ 120 ms. Entscheidend ist, ob er neu ist: neu aufgetreten bei Brustschmerz oder Dyspnoe an Ischämie und Lungenembolie denken."
+      },
+      "einsenderBefund": "V1 M-förmig → Rechtsschenkelblock",
+      "offen": "Im Originalfoto ist V2 eingekreist; der Kreis ist entfernt, ein blasser Ring bleibt. Bitte unmarkiertes Original nachliefern.",
+      "verifiziertVon": null,
+      "verifiziertAm": null
+    },
+    {
+      "id": "fall-02",
+      "nr": 2,
+      "titel": "AV-Block III°",
+      "status": "eingereicht",
+      "herkunft": "einsender",
+      "quelle": "Foto vom corpuls-Bildschirm (12-Kanal-Übersicht), Einsender: Projektinhaber; entzerrt und ohne Kopfzeile",
+      "bild": "/ekg/faelle/fall-02.webp",
+      "vorlage": "corpuls-c3-12kanal-bildschirm",
+      "vorschubMmS": 25,
+      "pxPerMm": 8.0,
+      "loesung": {
+        "rhythmus": "avb3",
+        "frequenz": 32,
+        "qrsBreite": "breit",
+        "schenkelblock": null,
+        "st": null,
+        "einordnung": "brady",
+        "gesamtbefund": "Totaler AV-Block mit breitem, langsamem Ersatzrhythmus.",
+        "lernpunkt": "P-Wellen laufen regelmäßig durch, ohne festen Bezug zum QRS (AV-Dissoziation), Vorhoffrequenz höher als Kammerfrequenz. Breiter Ersatzrhythmus spricht für einen tiefen, unzuverlässigen Ersatzschrittmacher."
+      },
+      "einsenderBefund": "AV-Block III",
+      "offen": null,
+      "verifiziertVon": null,
+      "verifiziertAm": null
+    },
+    {
+      "id": "fall-03",
+      "nr": 3,
+      "titel": "Höhergradiger AV-Block",
+      "status": "eingereicht",
+      "herkunft": "einsender",
+      "quelle": "Foto vom corpuls-Bildschirm (12-Kanal-Übersicht), Einsender: Projektinhaber; entzerrt und ohne Kopfzeile",
+      "bild": "/ekg/faelle/fall-03.webp",
+      "vorlage": "corpuls-c3-12kanal-bildschirm",
+      "vorschubMmS": 25,
+      "pxPerMm": 8.1,
+      "loesung": {
+        "rhythmus": "avb-hoehergradig",
+        "auchRichtig": {
+          "rhythmus": [
+            "avb2-mobitz"
+          ]
+        },
+        "frequenz": 20,
+        "qrsBreite": "schmal",
+        "schenkelblock": "keiner",
+        "st": null,
+        "einordnung": "brady",
+        "gesamtbefund": "AV-Block II° mit konstanter PQ-Zeit der übergeleiteten Schläge und mehreren blockierten P-Wellen in Folge (höhergradig).",
+        "lernpunkt": "Werden zwei oder mehr P-Wellen in Folge nicht übergeleitet, spricht man vom höhergradigen AV-Block, eingeordnet unter Mobitz II. Hohes Risiko für einen Übergang in den totalen AV-Block."
+      },
+      "einsenderBefund": "AV-Block II° Typ 2 (Mobitz), 1:3-Überleitung",
+      "offen": "Im Rhythmusstreifen zähle ich vier P-Wellen je übergeleitetem QRS (4:1) statt 3:1. Bitte prüfen.",
+      "verifiziertVon": null,
+      "verifiziertAm": null
+    },
+    {
+      "id": "fall-04",
+      "nr": 4,
+      "titel": "AV-Block II° Typ Wenckebach",
+      "status": "eingereicht",
+      "herkunft": "einsender",
+      "quelle": "Foto vom corpuls-Bildschirm (12-Kanal-Übersicht), Einsender: Projektinhaber; entzerrt und ohne Kopfzeile",
+      "bild": "/ekg/faelle/fall-04.webp",
+      "vorlage": "corpuls-c3-12kanal-bildschirm",
+      "vorschubMmS": 25,
+      "pxPerMm": 7.8,
+      "loesung": {
+        "rhythmus": "avb2-wenckebach",
+        "frequenz": 50,
+        "qrsBreite": "schmal",
+        "schenkelblock": "keiner",
+        "st": null,
+        "einordnung": "abklaeren",
+        "auchRichtig": {
+          "einordnung": [
+            "brady"
+          ]
+        },
+        "gesamtbefund": "AV-Block II° Typ Wenckebach (Mobitz I) mit gruppierten Schlägen.",
+        "lernpunkt": "Die PQ-Zeit verlängert sich von Schlag zu Schlag, bis eine P-Welle nicht übergeleitet wird; danach beginnt die Gruppe neu. Meist auf AV-Knoten-Ebene und oft gutartig, die Konsequenz richtet sich nach den Symptomen."
+      },
+      "einsenderBefund": "AV-Block 2a",
+      "offen": null,
+      "verifiziertVon": null,
+      "verifiziertAm": null
+    },
+    {
+      "id": "fall-05",
+      "nr": 5,
+      "titel": "Ausgedehnter ST-Hebungsinfarkt",
+      "status": "eingereicht",
+      "herkunft": "einsender",
+      "quelle": "Foto vom corpuls-Bildschirm (12-Kanal-Übersicht), Einsender: Projektinhaber; entzerrt und ohne Kopfzeile",
+      "bild": "/ekg/faelle/fall-05.webp",
+      "vorlage": "corpuls-c3-12kanal-bildschirm",
+      "vorschubMmS": 25,
+      "pxPerMm": 9.5,
+      "loesung": {
+        "rhythmus": "sinus",
+        "frequenz": 75,
+        "qrsBreite": "schmal",
+        "schenkelblock": "keiner",
+        "st": {
+          "hebungen": [
+            "II",
+            "III",
+            "aVF",
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5"
+          ],
+          "senkungen": [
+            "aVL"
+          ]
+        },
+        "einordnung": "stemi",
+        "gesamtbefund": "ST-Hebungen in Vorderwand (V1–V5) und Hinterwand (II, III, aVF) mit spiegelbildlicher Senkung in aVL.",
+        "lernpunkt": "Hebungen in zwei Wandregionen gleichzeitig kommen z. B. bei einem weit um die Herzspitze reichenden RIVA (wrap-around) oder bei Mehrgefäßbeteiligung vor. Spiegelbildliche Senkungen stützen die Diagnose."
+      },
+      "einsenderBefund": "ST-Hebungsinfarkt",
+      "offen": "Die Ableitungen mit Hebung und die Senkung in aVL habe ich abgelesen, nicht von dir übernommen. Bitte prüfen.",
+      "verifiziertVon": null,
+      "verifiziertAm": null
+    }
+  ]
+}

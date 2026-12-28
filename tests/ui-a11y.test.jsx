@@ -38,7 +38,7 @@ describe("BottomTabBar", () => {
     const a = labels();
     rerender(<BottomTabBar mode="medigabe" onMode={() => {}} onHome={() => {}} />);
     expect(labels()).toEqual(a);
-    expect(a).toEqual(["Start", "MedScan", "Medigabe"]);
+    expect(a).toEqual(["Start", "MedScan", "Medigabe", "EKG"]);
   });
 
   it("markiert das aktive Modul mit aria-current und ruft onHome für Start", () => {

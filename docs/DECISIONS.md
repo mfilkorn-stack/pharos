@@ -11,3 +11,5 @@ Eine Zeile je Entscheidung. Später ergänzen, nie löschen.
 2026-12-28 · SINNHAFT-Übergabetrainer · Modul, Proxy-Endpunkte /uebergabe/* und Navigation komplett entfernt · Platz für den EKG-Trainer, Entscheidung des Projektinhabers.
 2026-12-28 · EKG-Modul · Als Trainingsmodul für corpuls-C3-Ausdrucke, nicht als Diagnosewerkzeug; Einschätzungen zu hochgeladenen EKGs sind Lernhilfe, die Diagnose stellt der Mensch · Konzept in docs/EKG-KONZEPT.md.
 2026-12-28 · Datensparsamkeit EKG · Patientendaten auf Ausdrucken werden grundsätzlich abgeschnitten, bevor ein Bild das Gerät verlässt; Pharos verarbeitet keine Patientendaten · datenschutzrechtliche Klärung laut Projektinhaber erfolgt.
+2026-12-28 · EKG-Bildquellen · Nur eigene oder freigegebene Aufnahmen; Fotos von Vortragsfolien (u. a. grundkurs-ekg.de) und Lehrbuchseiten werden nicht übernommen · Urheberrecht; diese Motive dienen nur als Wunschliste für selbst simulierte Fälle.
+2026-12-28 · EKG-Fälle Phase 2 · Fünf corpuls-Bildschirmfotos des Projektinhabers als Fälle 1–5 mit Status eingereicht; Lösungen aus seiner Beschriftung, Messwerte abgelesen · Freigabe (geprüft) erst nach seiner Bestätigung.

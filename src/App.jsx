@@ -5,6 +5,7 @@ import DesktopSidebar from "./shell/DesktopSidebar.jsx";
 import BottomTabBar from "./shell/BottomTabBar.jsx";
 import Lexikon from "./modules/lexikon/Lexikon.jsx";
 import Medigabe from "./modules/medigabe/Medigabe.jsx";
+import Ekg from "./modules/ekg/Ekg.jsx";
 import ConsentGate, { CONSENT_TEXT } from "./modules/lexikon/components/ConsentGate.jsx";
 import { isAccepted } from "./modules/lexikon/lib/consent.js";
 import { setDauerPick } from "./lib/dauerPickMode.js";
@@ -84,6 +85,7 @@ export default function App() {
       <div className="flex-1 flex flex-col min-w-0">
         {mode === "lexikon" ? <Lexikon ref={lexRef} onNavState={onNavState} /> : null}
         {mode === "medigabe" ? <Medigabe onJumpToMedScan={jumpToMedScan} /> : null}
+        {mode === "ekg" ? <Ekg /> : null}
       </div>
 
       {/* Mobile-Navigation (< lg) */}

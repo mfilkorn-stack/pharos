@@ -1,6 +1,6 @@
 # EKG-Trainer — Konzept
 
-Stand: 28.12.2026 · Status: abgestimmt, Umsetzung ab Phase 2
+Stand: 28.12.2026 · Status: Phase 2 umgesetzt (5 Fälle, eingereicht)
 
 ## Zweck und Grenzen
 
@@ -78,9 +78,20 @@ im Bildbetrachter: zwei Punkte ergeben Millisekunden und Herzfrequenz.
 | Phase | Inhalt | Status |
 |---|---|---|
 | 1 | SINNHAFT-Trainer entfernen | erledigt |
-| 2 | Modul-Grundgerüst, kuratierte Fallbibliothek, Befundungs-Wizard, Bildbetrachter mit Messzirkel (offline) | nach Eingang der Beispiel-EKGs |
+| 2 | Modul-Grundgerüst, kuratierte Fallbibliothek, Befundungs-Wizard, Bildbetrachter mit Messzirkel (offline) | umgesetzt, Fälle warten auf Freigabe |
 | 3 | Upload mit Zuschnitt und KI-Einschätzung | danach |
 | 4 | Community-Einreichung und Prüf-Workflow | danach |
+
+## Aufbereitung der Bilder
+
+`scripts/ekg/rectify.py` (OpenCV, Entwicklerwerkzeug) findet die rosa Rasterfläche, entzerrt das Foto
+perspektivisch, entfernt blaue Stiftmarkierungen und misst das Raster (`pxPerMm`, aus dem 5-mm-Raster).
+Liegt die Erkennung daneben, werden die Ecken mit `--ecken` vorgegeben. Grenze: Markierungen direkt über
+der Kurve lassen sich nicht spurlos entfernen, ohne die Kurve zu beschädigen. Für Lernfälle daher immer
+das unmarkierte Original verwenden.
+
+Fotos vom Bildschirm sind die Notlösung: Spiegelungen und Perspektive kosten Genauigkeit. Besser ist der
+PDF- oder Bildexport aus der corpuls-Software.
 
 ## Offene Entscheidungen
 

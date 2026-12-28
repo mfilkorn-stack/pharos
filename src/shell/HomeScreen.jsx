@@ -1,4 +1,4 @@
-import { PharosLogo, MagnifyingGlassIcon, SyringeIcon, FlaskIcon, ArrowRightIcon, WifiIcon } from "../modules/lexikon/components/ui/icons.jsx";
+import { PharosLogo, MagnifyingGlassIcon, SyringeIcon, FlaskIcon, HeartPulseIcon, ArrowRightIcon, WifiIcon } from "../modules/lexikon/components/ui/icons.jsx";
 
 const TILES = [
   {
@@ -21,7 +21,13 @@ const TILES = [
     desc: "Toxidrome & Substanzen scannen — Antidot, Mischkonsum, Substanzwarnungen.",
     Icon: FlaskIcon,
     tag: "Erkennen",
-    span: true,
+  },
+  {
+    key: "ekg",
+    title: "EKG-Trainer",
+    desc: "12-Kanal-EKGs vom corpuls befunden und mit der Musterlösung vergleichen.",
+    Icon: HeartPulseIcon,
+    tag: "Üben",
   },
 ];
 
@@ -44,7 +50,7 @@ export default function HomeScreen({ onPick }) {
           Was brauchst du<span className="text-accent">?</span>
         </h1>
         <p className="text-text-secondary text-base mb-10 max-w-xl leading-relaxed">
-          Drei Werkzeuge, ein Ort. Wähle, womit du startest — du kannst jederzeit wechseln.
+          Vier Werkzeuge, ein Ort. Wähle, womit du startest — du kannst jederzeit wechseln.
         </p>
 
         {/* Tiles */}

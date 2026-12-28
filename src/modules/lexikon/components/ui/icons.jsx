@@ -287,3 +287,10 @@ export const PharosLogo = ({ className = "h-5 w-5" }) => (
     <path d="M9 19.5 L15 19.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
   </svg>
 );
+
+// EKG-Trainer: Kurve mit QRS-Zacke.
+export const HeartPulseIcon = ({ className = "h-4 w-4" }) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+    <path d="M2 12h4l2-4 3 9 3-12 2 7h6" />
+  </svg>
+);

@@ -42,6 +42,12 @@ export default defineConfig({
             options: { cacheName: "wirkstoff-ocr-models", expiration: { maxEntries: 4 } },
           },
           {
+            // EKG-Fallbilder: nicht im Precache (zu groß), nach dem ersten Öffnen offline verfügbar.
+            urlPattern: /\/ekg\/faelle\/.+\.webp$/,
+            handler: "CacheFirst",
+            options: { cacheName: "pharos-ekg-faelle", expiration: { maxEntries: 200 } },
+          },
+          {
             urlPattern: /zxing.*\.wasm$/,
             handler: "CacheFirst",
             options: { cacheName: "wirkstoff-zxing" },

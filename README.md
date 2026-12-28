@@ -12,7 +12,7 @@ Entscheidungsgrundlage.**
 |---|---|
 | **MedScan** (Lexikon) | Wirkstoffe und Handelsnamen nachschlagen, Packung oder Medikationsplan scannen (Barcode, BMP, OCR), Drogen und Toxidrome, SAA-Check gegen die Dauermedikation. Offline nutzbar. |
 | **Medigabe** | 8-Schritt-Wizard für die Medikamentengabe nach SAA/BPR 2025: Indikation, Kontraindikationen, Aufklärung, Dosis, 6-R-Regel, Doku-Zusammenfassung. |
-| **EKG-Trainer** (in Planung) | Befunden üben an corpuls-C3-Ausdrucken, Community-Fallsammlung, Lern-Einschätzung zu eigenen EKGs. Konzept: `docs/EKG-KONZEPT.md`. |
+| **EKG-Trainer** | 12-Kanal-EKGs vom corpuls befunden (Rhythmus, Frequenz, QRS, ST-Strecke, Einordnung), Messzirkel, Vergleich mit Musterlösung. Upload und Community-Fälle folgen, Konzept: `docs/EKG-KONZEPT.md`. |
 
 ## Stack
 

@@ -6,6 +6,7 @@ import {
   ClockIcon,
   FlaskIcon,
   SyringeIcon,
+  HeartPulseIcon,
   WifiIcon,
   PharosLogo,
 } from "../modules/lexikon/components/ui/icons.jsx";
@@ -13,6 +14,7 @@ import {
 const MODES = [
   { key: "lexikon", label: "MedScan", Icon: MagnifyingGlassIcon },
   { key: "medigabe", label: "Medigabe", Icon: SyringeIcon },
+  { key: "ekg", label: "EKG-Trainer", Icon: HeartPulseIcon },
 ];
 
 const LEXIKON_NAV = [

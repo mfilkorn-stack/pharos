@@ -13,3 +13,6 @@ Eine Zeile je Entscheidung. Später ergänzen, nie löschen.
 2026-12-28 · Datensparsamkeit EKG · Patientendaten auf Ausdrucken werden grundsätzlich abgeschnitten, bevor ein Bild das Gerät verlässt; Pharos verarbeitet keine Patientendaten · datenschutzrechtliche Klärung laut Projektinhaber erfolgt.
 2026-12-28 · EKG-Bildquellen · Nur eigene oder freigegebene Aufnahmen; Fotos von Vortragsfolien (u. a. grundkurs-ekg.de) und Lehrbuchseiten werden nicht übernommen · Urheberrecht; diese Motive dienen nur als Wunschliste für selbst simulierte Fälle.
 2026-12-28 · EKG-Fälle Phase 2 · Fünf corpuls-Bildschirmfotos des Projektinhabers als Fälle 1–5 mit Status eingereicht; Lösungen aus seiner Beschriftung, Messwerte abgelesen · Freigabe (geprüft) erst nach seiner Bestätigung.
+2026-12-28 · EKG-Fälle 3 und 5 geprüft · Fall 3 als höhergradiger AV-Block 4:1 (statt beschriftet 1:3), Fall 5 mit Hebungen V1–V5 und II/III/aVF, Senkung aVL · vom Projektinhaber bestätigt; Fälle 1, 2, 4 bleiben eingereicht.
+2026-12-28 · EKG-Herkunft · Die fünf Fälle sind echte Patienten-EKGs, ohne Kopfzeile und Datum · herkunft "real" ergänzt.
+2026-12-28 · EKG-Upload-Reihenfolge · Eigener Befund vor der KI-Einschätzung ist optional · Entscheidung des Projektinhabers; MDR-Abgrenzung stützt sich auf Zweckbestimmung Training und den Lernhilfe-Hinweis an jeder Einschätzung.

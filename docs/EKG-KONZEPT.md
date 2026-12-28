@@ -10,8 +10,9 @@ Möglichkeiten, die Diagnose stellt ausschließlich der Mensch. Dieser Hinweis s
 Einschätzung, nicht nur im Consent.
 
 Die MDR-Einordnung hängt an der Zweckbestimmung, nicht am Disclaimer. Deshalb bleibt der Upload
-erkennbar eine Übung: Die App fragt zuerst den eigenen Befund ab und zeigt die KI-Einschätzung erst
-danach als Vergleich (Vorschlag, siehe offene Entscheidungen).
+erkennbar eine Übung: Die App bietet zuerst den eigenen Befund an und zeigt die KI-Einschätzung als
+Vergleich. Der eigene Befund ist optional (Entscheidung 28.12.2026); wer ihn überspringt, sieht die
+Einschätzung mit demselben Lernhilfe-Hinweis und ohne Vergleichsansicht.
 
 ## Bausteine
 
@@ -30,7 +31,7 @@ V1–V4 anterior; reziproke Senkungen) liegt seiteneffektfrei in `lib/` und hat 
 1. Foto oder Scan des Ausdrucks aufnehmen.
 2. Zuschnitt im Browser nach corpuls-Layoutvorlage: Kopfzeile mit Patienten-, Einsatz- und Gerätedaten
    wird entfernt, Vorschau, Nutzer bestätigt. Neu kodiert über Canvas, dadurch keine EXIF-Daten.
-3. Eigener Befund im Wizard.
+3. Eigener Befund im Wizard (optional, überspringbar).
 4. KI-Einschätzung (Claude Vision über den Proxy): strukturiert, mit Unsicherheiten und den ähnlichsten
    geprüften Lernfällen. Das Bild wird nach der Antwort verworfen, nicht gespeichert, nicht geloggt.
 5. Optional als Community-Fall einreichen, mit Bestätigung, dass keine personenbezogenen Daten sichtbar
@@ -52,7 +53,7 @@ im Bildbetrachter: zwei Punkte ergeben Millisekunden und Herzfrequenz.
 {
   "id": "stemi-inferior-001",
   "status": "geprüft",
-  "herkunft": "simuliert | community",
+  "herkunft": "real | simuliert | community",
   "bild": "ekg/stemi-inferior-001.webp",
   "vorlage": "corpuls-c3-12kanal",
   "vorschubMmS": 25,
@@ -99,5 +100,4 @@ PDF- oder Bildexport aus der corpuls-Software.
   einfach, aber ohne Login offen für Spam. Supabase (Storage, Datenbank, Login, Rollen für Prüfer) ist
   belastbarer. Entscheidung vor Phase 4.
 - **Wer prüft Fälle** (`verifiziertVon`): Projektinhaber, zusätzlich Notarzt?
-- **Reihenfolge beim Upload:** eigener Befund zwingend vor der KI-Einschätzung oder optional.
 - **KI-Kosten:** Rate-Limit und Modellwahl für Bildauswertung.

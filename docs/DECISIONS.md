@@ -16,3 +16,4 @@ Eine Zeile je Entscheidung. Später ergänzen, nie löschen.
 2026-12-28 · EKG-Fälle 3 und 5 geprüft · Fall 3 als höhergradiger AV-Block 4:1 (statt beschriftet 1:3), Fall 5 mit Hebungen V1–V5 und II/III/aVF, Senkung aVL · vom Projektinhaber bestätigt; Fälle 1, 2, 4 bleiben eingereicht.
 2026-12-28 · EKG-Herkunft · Die fünf Fälle sind echte Patienten-EKGs, ohne Kopfzeile und Datum · herkunft "real" ergänzt.
 2026-12-28 · EKG-Upload-Reihenfolge · Eigener Befund vor der KI-Einschätzung ist optional · Entscheidung des Projektinhabers; MDR-Abgrenzung stützt sich auf Zweckbestimmung Training und den Lernhilfe-Hinweis an jeder Einschätzung.
+2026-12-28 · EKG-Fälle 2 und 4 geprüft · Lösungen inkl. abgelesener Frequenzen (Fall 2 ca. 32/min, Fall 4 ca. 50/min) vom Projektinhaber bestätigt; Fall 1 bleibt eingereicht bis zum unmarkierten Original.

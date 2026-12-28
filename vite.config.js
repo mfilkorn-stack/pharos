@@ -19,7 +19,7 @@ export default defineConfig({
       manifest: {
         name: "Pharos — Werkzeuge für den Einsatz",
         short_name: "Pharos",
-        description: "Wirkstoff-Lexikon, SAA-Medigabe und SINNHAFT-Übergabe-Trainer für Rettungsfachpersonal.",
+        description: "Wirkstoff-Lexikon und SAA-Medigabe für Rettungsfachpersonal.",
         lang: "de",
         start_url: "/",
         display: "standalone",

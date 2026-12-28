@@ -36,9 +36,9 @@ describe("BottomTabBar", () => {
   it("hat in jedem Modul dieselbe Reihenfolge inkl. Start", () => {
     const { rerender } = render(<BottomTabBar mode="lexikon" onMode={() => {}} onHome={() => {}} />);
     const a = labels();
-    rerender(<BottomTabBar mode="trainer" onMode={() => {}} onHome={() => {}} />);
+    rerender(<BottomTabBar mode="medigabe" onMode={() => {}} onHome={() => {}} />);
     expect(labels()).toEqual(a);
-    expect(a).toEqual(["Start", "MedScan", "Medigabe", "Übergabe"]);
+    expect(a).toEqual(["Start", "MedScan", "Medigabe"]);
   });
 
   it("markiert das aktive Modul mit aria-current und ruft onHome für Start", () => {

@@ -46,7 +46,7 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Gemeinsamer Hero-Hintergrund (Startseite, Übergabe) — vorher zweimal inline-Hex. */
+/* Gemeinsamer Hero-Hintergrund (Startseite) — vorher zweimal inline-Hex. */
 .bg-hero {
   background: radial-gradient(ellipse at top left, var(--color-bg-secondary) 0%, #070b16 55%, var(--color-bg-primary) 100%);
 }

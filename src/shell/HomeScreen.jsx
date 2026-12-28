@@ -1,4 +1,4 @@
-import { PharosLogo, MagnifyingGlassIcon, ClipboardCheckIcon, SyringeIcon, FlaskIcon, ArrowRightIcon, WifiIcon } from "../modules/lexikon/components/ui/icons.jsx";
+import { PharosLogo, MagnifyingGlassIcon, SyringeIcon, FlaskIcon, ArrowRightIcon, WifiIcon } from "../modules/lexikon/components/ui/icons.jsx";
 
 const TILES = [
   {
@@ -21,13 +21,7 @@ const TILES = [
     desc: "Toxidrome & Substanzen scannen — Antidot, Mischkonsum, Substanzwarnungen.",
     Icon: FlaskIcon,
     tag: "Erkennen",
-  },
-  {
-    key: "trainer",
-    title: "Übergabe",
-    desc: "SINNHAFT-Übergabe einsprechen — die KI sortiert und bewertet wie das ZNA-Team.",
-    Icon: ClipboardCheckIcon,
-    tag: "Trainieren",
+    span: true,
   },
 ];
 
@@ -50,7 +44,7 @@ export default function HomeScreen({ onPick }) {
           Was brauchst du<span className="text-accent">?</span>
         </h1>
         <p className="text-text-secondary text-base mb-10 max-w-xl leading-relaxed">
-          Vier Werkzeuge, ein Ort. Wähle, womit du startest — du kannst jederzeit wechseln.
+          Drei Werkzeuge, ein Ort. Wähle, womit du startest — du kannst jederzeit wechseln.
         </p>
 
         {/* Tiles */}
@@ -78,7 +72,7 @@ export default function HomeScreen({ onPick }) {
         {/* Offline note */}
         <div className="mt-10 flex items-center gap-2 text-text-muted text-xs">
           <WifiIcon className="h-4 w-4 text-success flex-shrink-0" />
-          <span>MedScan läuft offline. Übergabe-Bewertung benötigt Internet.</span>
+          <span>MedScan und Medigabe laufen offline. KI-Funktionen benötigen Internet.</span>
         </div>
 
         <footer className="mt-12 pt-6 border-t border-border font-mono text-[11px] tracking-wide text-text-muted">

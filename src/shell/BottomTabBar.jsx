@@ -1,6 +1,5 @@
 import {
   MagnifyingGlassIcon,
-  ClipboardCheckIcon,
   SyringeIcon,
   PharosLogo,
 } from "../modules/lexikon/components/ui/icons.jsx";
@@ -12,7 +11,6 @@ const TABS = [
   { key: "home", label: "Start", Icon: PharosLogo },
   { key: "lexikon", label: "MedScan", Icon: MagnifyingGlassIcon },
   { key: "medigabe", label: "Medigabe", Icon: SyringeIcon },
-  { key: "trainer", label: "Übergabe", Icon: ClipboardCheckIcon },
 ];
 
 export default function BottomTabBar({ mode, onMode, onHome }) {

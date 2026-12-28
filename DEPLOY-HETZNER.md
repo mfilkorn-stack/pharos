@@ -10,7 +10,6 @@ Fertige Artefakte in `deploy/`: [`Caddyfile`](deploy/Caddyfile), [`pharos-ki-pro
 - `src/modules/lexikon/data/*.json` sind **im Repo getrackt** → `npm run data` am Server **nicht nötig**.
 - `public/tesseract/*.traineddata` ist **gitignored** → `npm run data:ocr` einmalig am Server (~1,5 MB, Internet nötig).
 - `VITE_KI_PROXY_URL` wird **zur Build-Zeit** eingebettet → vor `npm run build` korrekt setzen (`https://www.pharos.team/ki`).
-- Caddy proxyt **`/uebergabe/*`** mit (Trainer parse/evaluate) — nicht nur `/ki`,`/enrich`.
 - ⚠️ Enrich-Cache: Proxy schreibt `public/data/extras-runtime.json`, Client lädt `/data/extras-runtime.json`. Die Caddyfile servt diese Datei daher aus `public/` (sonst erst nach Rebuild sichtbar).
 
 ---
@@ -102,9 +101,8 @@ deploy ALL=(root) NOPASSWD: /usr/bin/systemctl restart pharos-ki-proxy
 1. `curl https://www.pharos.team/health` → `{"ok":true,"hasKey":true}`
 2. Seite öffnen → HomeScreen, gültiges Zertifikat.
 3. **Lexikon**: Suche; unbekannter Wirkstoff → „Mit KI suchen" → `/enrich`; Eintrag bleibt nach Reload.
-4. **Trainer**: Diktat → `/uebergabe/parse` → Abgeben → `/uebergabe/evaluate` → Score.
-5. **Offline** (DevTools): Lexikon aus Cache; Trainer zeigt Netz-Banner.
-6. `journalctl -u pharos-ki-proxy -f`; Reboot-Test → Service startet automatisch.
+4. **Offline** (DevTools): Lexikon und Medigabe laden aus dem Cache.
+5. `journalctl -u pharos-ki-proxy -f`; Reboot-Test → Service startet automatisch.
 
 ## Sicherheit / Compliance
 - `.env.local` `chmod 600`. Optional `fail2ban`, `unattended-upgrades`.

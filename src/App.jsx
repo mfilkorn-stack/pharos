@@ -4,7 +4,6 @@ import HomeScreen from "./shell/HomeScreen.jsx";
 import DesktopSidebar from "./shell/DesktopSidebar.jsx";
 import BottomTabBar from "./shell/BottomTabBar.jsx";
 import Lexikon from "./modules/lexikon/Lexikon.jsx";
-import Trainer from "./modules/trainer/Trainer.jsx";
 import Medigabe from "./modules/medigabe/Medigabe.jsx";
 import ConsentGate, { CONSENT_TEXT } from "./modules/lexikon/components/ConsentGate.jsx";
 import { isAccepted } from "./modules/lexikon/lib/consent.js";
@@ -84,7 +83,6 @@ export default function App() {
       {/* Modul-Inhalt */}
       <div className="flex-1 flex flex-col min-w-0">
         {mode === "lexikon" ? <Lexikon ref={lexRef} onNavState={onNavState} /> : null}
-        {mode === "trainer" ? <Trainer /> : null}
         {mode === "medigabe" ? <Medigabe onJumpToMedScan={jumpToMedScan} /> : null}
       </div>
 

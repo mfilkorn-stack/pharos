@@ -1,5 +1,5 @@
 [Unit]
-Description=Pharos KI-Proxy (Claude Vision/Enrich + Übergabe-Trainer)
+Description=Pharos KI-Proxy (Claude Vision/Enrich + SAA-Check)
 After=network.target
 
 [Service]

@@ -14,9 +14,9 @@ www.pharos.team {
 		-Server
 	}
 
-	# API → Node-Proxy (Lexikon-KI + Übergabe-Trainer).
+	# API → Node-Proxy (Lexikon-KI, SAA-Check).
 	# WICHTIG: als handle-Block, damit die API-Pfade VOR dem SPA-Fallback matchen.
-	@api path /ki /enrich /health /uebergabe/* /saa-check /saa-matrix
+	@api path /ki /enrich /health /saa-check /saa-matrix
 	handle @api {
 		reverse_proxy localhost:8787
 	}

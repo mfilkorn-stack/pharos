@@ -5,8 +5,8 @@ import {
   StarIcon,
   ClockIcon,
   FlaskIcon,
-  ClipboardCheckIcon,
   SyringeIcon,
+  HeartPulseIcon,
   WifiIcon,
   PharosLogo,
 } from "../modules/lexikon/components/ui/icons.jsx";
@@ -14,7 +14,7 @@ import {
 const MODES = [
   { key: "lexikon", label: "MedScan", Icon: MagnifyingGlassIcon },
   { key: "medigabe", label: "Medigabe", Icon: SyringeIcon },
-  { key: "trainer", label: "Übergabe", Icon: ClipboardCheckIcon },
+  { key: "ekg", label: "EKG-Trainer", Icon: HeartPulseIcon },
 ];
 
 const LEXIKON_NAV = [
@@ -97,10 +97,10 @@ export default function DesktopSidebar({ mode, active, counts = {}, onNav, onMod
           <WifiIcon className="h-4 w-4 text-success flex-shrink-0" />
           <div>
             <div className="text-xs font-semibold text-text-primary">
-              {mode === "trainer" ? "Bewertung braucht Netz" : "Offline verfügbar"}
+              Offline verfügbar
             </div>
             <div className="text-[11px] text-text-muted mt-0.5">
-              {mode === "trainer" ? "Üben & Diktat offline möglich" : "Daten lokal gespeichert"}
+              Daten lokal gespeichert
             </div>
           </div>
         </div>

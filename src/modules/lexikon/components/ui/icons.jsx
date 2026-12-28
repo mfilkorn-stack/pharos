@@ -256,14 +256,6 @@ export const TrashIcon = ({ className = "h-4 w-4" }) => (
   </svg>
 );
 
-// Übergabe-Trainer: Klemmbrett mit Häkchen (strukturierte Übergabe).
-export const ClipboardCheckIcon = ({ className = "h-4 w-4" }) => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
-    <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
-    <rect x="9" y="3" width="6" height="4" rx="1" />
-    <path d="m9 14 2 2 4-4" />
-  </svg>
-);
 
 // Schild mit Häkchen — Verifizierungs-Status (KI-valide).
 export const ShieldCheckIcon = ({ className = "h-4 w-4" }) => (
@@ -293,5 +285,12 @@ export const PharosLogo = ({ className = "h-5 w-5" }) => (
     <circle cx="12" cy="16" r="2.2" fill="currentColor" />
     {/* Basis-Strich */}
     <path d="M9 19.5 L15 19.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+  </svg>
+);
+
+// EKG-Trainer: Kurve mit QRS-Zacke.
+export const HeartPulseIcon = ({ className = "h-4 w-4" }) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+    <path d="M2 12h4l2-4 3 9 3-12 2 7h6" />
   </svg>
 );

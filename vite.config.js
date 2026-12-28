@@ -19,7 +19,7 @@ export default defineConfig({
       manifest: {
         name: "Pharos — Werkzeuge für den Einsatz",
         short_name: "Pharos",
-        description: "Wirkstoff-Lexikon, SAA-Medigabe und SINNHAFT-Übergabe-Trainer für Rettungsfachpersonal.",
+        description: "Wirkstoff-Lexikon und SAA-Medigabe für Rettungsfachpersonal.",
         lang: "de",
         start_url: "/",
         display: "standalone",
@@ -40,6 +40,12 @@ export default defineConfig({
             urlPattern: /\/tesseract\/.+\.traineddata$/,
             handler: "CacheFirst",
             options: { cacheName: "wirkstoff-ocr-models", expiration: { maxEntries: 4 } },
+          },
+          {
+            // EKG-Fallbilder: nicht im Precache (zu groß), nach dem ersten Öffnen offline verfügbar.
+            urlPattern: /\/ekg\/faelle\/.+\.webp$/,
+            handler: "CacheFirst",
+            options: { cacheName: "pharos-ekg-faelle", expiration: { maxEntries: 200 } },
           },
           {
             urlPattern: /zxing.*\.wasm$/,

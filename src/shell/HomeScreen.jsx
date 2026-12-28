@@ -1,4 +1,4 @@
-import { PharosLogo, MagnifyingGlassIcon, ClipboardCheckIcon, SyringeIcon, FlaskIcon, ArrowRightIcon, WifiIcon } from "../modules/lexikon/components/ui/icons.jsx";
+import { PharosLogo, MagnifyingGlassIcon, SyringeIcon, FlaskIcon, HeartPulseIcon, ArrowRightIcon, WifiIcon } from "../modules/lexikon/components/ui/icons.jsx";
 
 const TILES = [
   {
@@ -23,11 +23,11 @@ const TILES = [
     tag: "Erkennen",
   },
   {
-    key: "trainer",
-    title: "Übergabe",
-    desc: "SINNHAFT-Übergabe einsprechen — die KI sortiert und bewertet wie das ZNA-Team.",
-    Icon: ClipboardCheckIcon,
-    tag: "Trainieren",
+    key: "ekg",
+    title: "EKG-Trainer",
+    desc: "12-Kanal-EKGs vom corpuls befunden und mit der Musterlösung vergleichen.",
+    Icon: HeartPulseIcon,
+    tag: "Üben",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function HomeScreen({ onPick }) {
         {/* Offline note */}
         <div className="mt-10 flex items-center gap-2 text-text-muted text-xs">
           <WifiIcon className="h-4 w-4 text-success flex-shrink-0" />
-          <span>MedScan läuft offline. Übergabe-Bewertung benötigt Internet.</span>
+          <span>MedScan und Medigabe laufen offline. KI-Funktionen benötigen Internet.</span>
         </div>
 
         <footer className="mt-12 pt-6 border-t border-border font-mono text-[11px] tracking-wide text-text-muted">

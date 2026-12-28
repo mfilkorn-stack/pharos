@@ -12,7 +12,7 @@ Entscheidungsgrundlage.**
 |---|---|
 | **MedScan** (Lexikon) | Wirkstoffe und Handelsnamen nachschlagen, Packung oder Medikationsplan scannen (Barcode, BMP, OCR), Drogen und Toxidrome, SAA-Check gegen die Dauermedikation. Offline nutzbar. |
 | **Medigabe** | 8-Schritt-Wizard für die Medikamentengabe nach SAA/BPR 2025: Indikation, Kontraindikationen, Aufklärung, Dosis, 6-R-Regel, Doku-Zusammenfassung. |
-| **Übergabe** (Trainer) | SINNHAFT-Übergabe nach Gräff et al. 2023 einsprechen oder tippen; die KI sortiert in die Felder und bewertet wie das aufnehmende ZNA-Team. |
+| **EKG-Trainer** | 12-Kanal-EKGs vom corpuls befunden (Rhythmus, Frequenz, QRS, ST-Strecke, Einordnung), Messzirkel, Vergleich mit Musterlösung. Upload und Community-Fälle folgen, Konzept: `docs/EKG-KONZEPT.md`. |
 
 ## Stack
 
